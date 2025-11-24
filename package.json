@@ -1,0 +1,24 @@
+{
+  "name": "gas_scrape_general2",
+  "version": "1.0.0",
+  "description": "GASでスクレイプする [gas_scrape_general](https://github.com/yo16/gas_scrape_general)をベースにしています。",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/yo16/gas_scrape_general2.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/yo16/gas_scrape_general2/issues"
+  },
+  "homepage": "https://github.com/yo16/gas_scrape_general2#readme",
+  "dependencies": {
+    "@google/clasp": "^3.1.3"
+  }
+}
